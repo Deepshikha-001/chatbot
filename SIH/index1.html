@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SmartCampus Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <!-- <div id="img"><img src="image.png" alt=""></div> -->
+        <div class="logo"><img src="image.png" alt="">SmartCampus 
+        <span>Chatbot</span></div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Help</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+            <a href="#" class="portal">Student Portal</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Feel free to ask your queries!</h1>
+        <p>Explore campus resources and support in your preferred language!</p>
+
+        <div class="tabs">
+            <button class="active">Academics</button>
+            <button class="active">Administration</button>
+            <button class="active">Events</button>
+            <button class="active">Hostel &amp; Facilities</button>
+        </div>
+
+        <form>
+            <div class="form-group">
+                <label>Your Query</label>
+                <input type="text" placeholder="Type your question here...." />
+            </div>
+            <div class="form-group">
+                <label>Language Preference</label>
+                <select>
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Tamil</option>
+                    <option>Rajasthani</option>
+                    <option>Gujarati</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Select Department</label>
+                <select>
+                    <option>CSE</option>
+                    <option>EEE</option>
+                    <option>ME</option>
+                    <option>Civil</option>
+                    <option>B.Arch</option>
+                </select>
+            </div>
+            <div class="form-group checkbox">
+                <input type="checkbox" id="anonymous" />
+                <label for="anonymous">Ask anonymously</label>
+            </div>
+            <button type="submit" class="btn">Get Help</button>
+        </form>
+
+        <div class="suggestions">
+            <a href="#">How do I apply for a scholarship?</a>
+            <a href="#">When is the next club event?</a>
+            <a href="#">What are the modes of fee payment?</a>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#">Privacy & Terms</a>
+        <a href="#">Language Settings</a>
+        <a href="#">Report an Issue</a>
+    </footer>
+</body>
+</html>
